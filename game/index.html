@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brass &amp; Brine — a pirate game of The Sundial Reach</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="sea" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div id="windrose-wrap" class="panel">
+      <canvas id="windrose" width="150" height="150"></canvas>
+      <div id="point-of-sail">BEAM REACH</div>
+      <div id="wind-speed">WIND 12 KT</div>
+    </div>
+    <div id="objective" class="panel"></div>
+    <div id="manifest" class="panel"></div>
+    <div id="stancebar" class="panel"></div>
+    <div id="speedo" class="panel"></div>
+    <div id="message"></div>
+    <div id="banner"></div>
+  </div>
+  <div id="ledger" class="overlay" hidden>
+    <div class="sheet">
+      <h1 id="ledger-title">PORT LEDGER</h1>
+      <div id="ledger-sub"></div>
+      <div id="ledger-trade"></div>
+      <div id="ledger-yard"></div>
+      <div class="sheet-foot"><button id="ledger-close">CAST OFF&nbsp;&nbsp;[E]</button></div>
+    </div>
+  </div>
+  <div id="chart" class="overlay" hidden>
+    <div class="sheet">
+      <h1>NAUTICAL SEA CHART &mdash; THE SUNDIAL REACH</h1>
+      <canvas id="chartmap" width="1100" height="620"></canvas>
+      <div class="sheet-foot">Click the chart to drop a brass compass waypoint &nbsp;&middot;&nbsp; [M] or [Tab] to stow the chart</div>
+    </div>
+  </div>
+  <div id="endscreen" class="overlay" hidden>
+    <div class="sheet">
+      <h1 id="end-title"></h1>
+      <div id="end-body"></div>
+      <div class="sheet-foot"><button id="end-again">SAIL AGAIN</button><button id="end-keep">KEEP SAILING</button></div>
+    </div>
+  </div>
+  <div id="help" class="panel">A/D helm &nbsp;&middot;&nbsp; W/S sails &nbsp;&middot;&nbsp; Mouse aim, Click/Space fire &nbsp;&middot;&nbsp; Q ammo &nbsp;&middot;&nbsp; 1&ndash;4 crew stance &nbsp;&middot;&nbsp; E dock &nbsp;&middot;&nbsp; J jettison &nbsp;&middot;&nbsp; M chart &nbsp;&middot;&nbsp; V sound</div>
+</div>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
